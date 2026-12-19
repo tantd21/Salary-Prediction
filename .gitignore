@@ -1,0 +1,17 @@
+# Large dataset (>100MB GitHub limit)
+Datasets/survey_results_public.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
